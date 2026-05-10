@@ -1,0 +1,67 @@
+{
+  "name": "cloudtune-compute-planner",
+  "version": "0.1.0",
+  "description": "Conservative CLI planner for LLM fine-tuning method, GPU fit, budget, and SkyPilot config generation.",
+  "type": "module",
+  "bin": {
+    "ctune": "./dist/cli.js",
+    "cloudtune-plan": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "docs"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "check": "npm run typecheck && npm test && npm run build",
+    "format:check": "prettier \"**/*.{md,json,yml,yaml,ts}\" --check",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run check",
+    "ctune": "tsx src/cli.ts"
+  },
+  "keywords": [
+    "llm-training",
+    "qlora",
+    "gpu-planner",
+    "skypilot",
+    "finetuning",
+    "ai-infra",
+    "cloud-gpu"
+  ],
+  "homepage": "https://github.com/David-Wu1119/cloudtune-compute-planner#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/David-Wu1119/cloudtune-compute-planner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/David-Wu1119/cloudtune-compute-planner/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.18.0"
+  },
+  "packageManager": "pnpm@10.11.0",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "picocolors": "^1.1.1",
+    "yaml": "^2.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.3",
+    "prettier": "^3.8.3",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.15"
+  }
+}

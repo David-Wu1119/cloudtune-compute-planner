@@ -1,0 +1,21 @@
+{"instruction":"Classify sentiment","input":"I love this product","output":"positive"}
+{"instruction":"Classify sentiment","input":"This failed badly","output":"negative"}
+{"instruction":"Classify sentiment","input":"It was fine","output":"neutral"}
+{"instruction":"Classify sentiment","input":"Would buy again","output":"positive"}
+{"instruction":"Classify sentiment","input":"Not useful","output":"negative"}
+{"instruction":"Classify sentiment","input":"Great quality","output":"positive"}
+{"instruction":"Classify sentiment","input":"Slow and broken","output":"negative"}
+{"instruction":"Classify sentiment","input":"Average","output":"neutral"}
+{"instruction":"Classify sentiment","input":"Excellent","output":"positive"}
+{"instruction":"Classify sentiment","input":"Terrible","output":"negative"}
+{"instruction":"Classify sentiment","input":"Good","output":"positive"}
+{"instruction":"Classify sentiment","input":"Bad","output":"negative"}
+{"instruction":"Classify sentiment","input":"Okay","output":"neutral"}
+{"instruction":"Classify sentiment","input":"Fast","output":"positive"}
+{"instruction":"Classify sentiment","input":"Unreliable","output":"negative"}
+{"instruction":"Classify sentiment","input":"Helpful","output":"positive"}
+{"instruction":"Classify sentiment","input":"Confusing","output":"negative"}
+{"instruction":"Classify sentiment","input":"Solid","output":"positive"}
+{"instruction":"Classify sentiment","input":"Weak","output":"negative"}
+{"instruction":"Classify sentiment","input":"Useful","output":"positive"}
+{"instruction":"Classify sentiment","input":"Useful","output":"positive"}
